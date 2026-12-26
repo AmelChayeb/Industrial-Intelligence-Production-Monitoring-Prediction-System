@@ -3,7 +3,6 @@
 An intelligent industrial monitoring and analytics solution designed to transform production data into actionable insights.
 
 ## Project Overview
-
 Developed as an engineering project in an industrial production environment, this platform focuses on improving production visibility through KPI monitoring, data visualization, anomaly detection, and predictive analytics.
 
 The solution brings together data-driven monitoring and machine learning techniques to help identify operational patterns, investigate production losses, and support informed decision-making.
